@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Bakery</title>
+    <script src="js/app.js" defer></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cabin&family=Herr+Von+Muellerhoff&family=Poiret+One&family=Source+Sans+Pro:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                    <i class="fas fa-times"></i>
+                </div>
+                <a href="index.html" class="logo">Raj Bakery</a>
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link active">Reservation</a>
+                    </li>
+                    
+					<li class=" nav-item">
+                        <a href="about.html#cart" onclick="displayCart()" class="nav-link">Cart</a>
+                    </li>
+					
+                    <li class="nav-item">
+                        <a href="bakers.html" class="nav-link">Bakers</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero small-size-hero" id="hero">
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about">
+        <div class="container">
+            <div class="row">
+                <div class="description padding-right animate-left">
+                    <div class="global-headline">
+                        <h2 class="sub-headline">
+                            Read
+                        </h2>
+                        <h3 class="headline headline-dark">Our Story</h3>
+                        <div class="asterisk"><i class="fas fa-asterisk"></i></div>
+                    </div>
+                    <p>At Raj Bakers, baking isn't just a job—it's our passion.our bakery is a celebration of homemade goodness and cherished memories. From our humble beginnings to becoming a beloved neighborhood fixture, we're dedicated to crafting artisanal delights that bring people together. With each bite, taste the love and tradition baked into every treat. Welcome to our bakery—where every pastry tells a story.</p>
+                </div>
+                <div class="image animate-right">
+                    <img class="animate-top" src="images/about-img-2.jpeg" alt="bread">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about">
+        <div class="container">
+            <div class="row">
+                <div class="image padding-right margin-bottom animate-left">
+                    <img src="images/about-img-1.jpeg" alt="bread">
+                </div>
+                <div class="description animate-right">
+                    <div class="global-headline">
+                        <h2 class="sub-headline">
+                            Bread
+                        </h2>
+                        <h3 class="headline headline-dark">So Good</h3>
+                        <div class="asterisk"><i class="fas fa-asterisk"></i></div>
+                    </div>
+                    <p>Come on in and experience the magic of Raj Bakery . Whether you're a longtime fan or a first-time visitor, we can't wait to welcome you with open arms and a delicious treat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+	
+	
+
+    <!-- Modal for the order form -->
+    
+    <!-- RESERVATION SECTION -->
+   <!-- RESERVATION SECTION -->
+
+<section id="products" class="reservation">
+    <div class="container" >
+        <div class="reservation__container" >
+            <h4>Choose Bakery Product</h4>
+            <div class="products">
+                
+            <div class="product icecream">
+                <img src="images/cookie1.jpg" alt="Ice Cream">
+                <h2>Monster Cookie</h2>
+                <p>150 Rs</p>
+                <button onclick="addToCart('Cookie', 150)">Add to Cart</button>
+            </div>
+			<div class="product icecream">
+                <img src="images/cookie5.jpg" alt="Ice Cream">
+                <h2>crumbl cookie</h2>
+                <p>250 Rs</p>
+                <button onclick="addToCart('Cookie', 250)">Add to Cart</button>
+            </div>
+			<div class="product icecream">
+                <img src="images/cookie3.jpg" alt="Ice Cream">
+                <h2>Fig cookie</h2>
+                <p>300 Rs</p>
+                <button onclick="addToCart('Cookie', 300)">Add to Cart</button>
+            </div>
+			<div class="product icecream">
+                <img src="images/cookie4.jpg" alt="Ice Cream">
+                <h2>Chip cookie</h2>
+                <p>500 Rs</p>
+                <button onclick="addToCart('Cookie', 500)">Add to Cart</button>
+            </div>
+            <div class="product cookies">
+                <img src="images/icecream1.jpg" alt="Cookies">
+                <h2>choclate icecream</h2>
+                <p>340 Rs</p>
+                <button onclick="addToCart('icecream', 340)">Add to Cart</button>
+            </div>
+			
+			<div class="product cookies">
+                <img src="images/icecream2.jpeg" alt="Cookies">
+                <h2>choclate icecream</h2>
+                <p>340 Rs</p>
+                <button onclick="addToCart('icecream', 340)">Add to Cart</button>
+            </div>
+			<div class="product cookies">
+                <img src="images/icecream3.jpeg" alt="Cookies">
+                <h2>Rainbow icecream</h2>
+                <p>300 Rs</p>
+                <button onclick="addToCart('icecream', 300)">Add to Cart</button>
+            </div>
+			<div class="product cookies">
+                <img src="images/icecream4.jpg" alt="Cookies">
+                <h2>Jhulubar icecream</h2>
+                <p>100 RS</p>
+                <button onclick="addToCart('icecream', 100)">Add to Cart</button>
+            </div>
+			<div class="product cookies">
+                <img src="images/colddrink1.jpg" alt="Cookies">
+                <h2>Cold Drinks</h2>
+                <p>50 Rs/p>
+                <button onclick="addToCart('Cold Drinks',50)">Add to Cart</button>
+            </div>
+            <div class="product colddrinks">
+                <img src="images/colddrink2.jpg" alt="Cold Drinks">
+                <h2>Cold Drinks</h2>
+                <p>150 Rs</p>
+                <button onclick="addToCart('Cold Drinks', 150)">Add to Cart</button>
+            </div>
+			 <div class="product colddrinks">
+                <img src="images/colddrink3.jpg" alt="Cold Drinks">
+                <h2>Cold Drinks</h2>
+                <p>200 Rs</p>
+                <button onclick="addToCart('Cold Drinks', 200">Add to Cart</button>
+            </div>
+			 <div class="product colddrinks">
+                <img src="images/colddrink4.jpg" alt="Cold Drinks">
+                <h2>Cold Drinks</h2>
+                <p>250 Rs</p>
+                <button onclick="addToCart('Cold Drinks', 250)">Add to Cart</button>
+            </div>
+			 <div class="product colddrinks">
+                <img src="images/samosa.jpg" alt="Cold Drinks">
+                <h2>Samosa</h2>
+                <p>120 Rs</p>
+                <button onclick="addToCart('Samosa', 120)">Add to Cart</button>
+            </div>
+			 <div class="product colddrinks">
+                <img src="images/dhokla.jpg" alt="Cold Drinks">
+                <h2>Dhokla</h2>
+                <p>200 Rs</p>
+                <button onclick="addToCart('Dhokla', 200)">Add to Cart</button>
+            </div>
+			<div class="product colddrinks">
+                <img src="images/kachori.jpg" alt="Cold Drinks">
+                <h2>kachori</h2>
+                <p>200 Rs</p>
+                <button onclick="addToCart('kachori', 150)">Add to Cart</button>
+            </div>
+			<div class="product colddrinks">
+                <img src="images/d1.jpg" alt="Cold Drinks">
+                <h2>Damni Dhokla</h2>
+                <p>200 Rs</p>
+                <button onclick="addToCart('Damni Dhokla', 200)">Add to Cart</button>
+            </div>
+			<div class="product colddrinks">
+                <img src="images/cake1.jpg" alt="Cold Drinks">
+                <h2>Chocklate Cake</h2>
+                <p>450 Rs</p>
+                <button onclick="addToCart('Cake', 450)">Add to Cart</button>
+            </div>
+			<div class="product colddrinks">
+                <img src="images/cake2.jpg" alt="Cold Drinks">
+                <h2>Sprinkle Cake</h2>
+                <p>750 Rs</p>
+                <button onclick="addToCart('Cake', 750)">Add to Cart</button>
+            </div>
+			<div class="product colddrinks">
+                <img src="images/cake3.jpg" alt="Cold Drinks">
+                <h2>Black Forest</h2>
+                <p>800 Rs</p>
+                <button onclick="addToCart('Cake', 800)">Add to Cart</button>
+            </div>
+			<div class="product colddrinks">
+                <img src="images/cake4.jpg" alt="Cold Drinks">
+                <h2>Nake Cake</h2>
+                <p>600 Rs</p>
+                <button onclick="addToCart('Cake', 600)">Add to Cart</button>
+            </div>
+            <!-- Add more product items here -->
+        
+                <!-- Add more product options here -->
+            </div>
+        </div>
+    </div>
+	
+	
+</section>
+
+
+
+<aside id="cart" style="display:none;">
+            <h2>Shopping Cart</h2>
+            <ul style="display: center;" id="cart-items">
+                <!-- Cart items will be added dynamically using JavaScript -->
+            </ul>
+            <div id="cart-total">
+                <p>Total: Rs<span id="total">0.00</span></p>
+                <button onclick="checkout()">Checkout</button>
+				<h4>Pay Using QR</h4>
+				<img src="images/qr.jpg" alt="Italian Trulli">
+
+            </div>
+        </aside>
+
+
+<!-- BOOK YOUR ORDER SECTION -->
+<section class="book-order" id="book-order" style="display: none;">
+        <div class="container">
+            <h4>Book Your Order</h4>
+            <form action="#" class="order-form">
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" value="1">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="address">Your Address:</label>
+                <input type="text" id="address" name="address" required>
+                <button type="button" class="btn btn-primary" id="book-order-btn">Book Order</button>
+            </form>
+            <p id="order-success-msg" style="display: none;">Your order has been booked successfully!</p>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="back-to-top">
+                <a href="#hero"><i class="fas fa-chevron-up"></i></a>
+            </div>
+            <div class="footer__content">
+                <div class="footer__content-about animate-top">
+                    <h4>About Bakery</h4>
+                    <div class="asterisk"><i class="fas fa-asterisk"></i></div>
+                    <p>Come on in and experience the magic of Raj Bakery . Whether you're a longtime fan or a first-time visitor, we can't wait to welcome you with open arms and a delicious treat</p>
+                </div>
+                <div class="footer__content-divider animate-bottom">
+                    <div class="social-media">
+                        <h4>Follow Us</h4>
+                        <ul class="social-icons">
+                            <li>
+                                <a href="#">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <i class="fab fa-pinterest"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="newsletter-container">
+                        <h4>Newsletter</h4>
+                        <form action="" class="newsletter-form">
+                            <div class="newsletter-form-box">
+                                <input type="text" class="newsletter-input" placeholder="Your email address...">
+                                <button class="newsletter-btn" type="submit">
+                                    <i class="fas fa-envelope"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
